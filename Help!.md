@@ -4,4 +4,4 @@ Add to this wiki, and hopefully I can help you out. Please note, I only speak En
 
 ------------
 
-Feature Request / Help : Command line options? I would like to be able to control AudioSwitcher from TaskScheduler, etc. 
+Feature Request / Help : Command line options? I would like to be able to control AudioSwitcher from TaskScheduler, etc. -- stormagnet@gmail.com
